@@ -1,0 +1,3 @@
+/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/Mini_project.dir
+/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/rebuild_cache.dir

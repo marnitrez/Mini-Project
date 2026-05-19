@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/.\" -g -std=gnu++14 -fcolor-diagnostics -o CMakeFiles/Mini_project.dir/AdoptionCenter.cpp.o -c \"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/AdoptionCenter.cpp\"",
+  "file": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/AdoptionCenter.cpp",
+  "output": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/Mini_project.dir/AdoptionCenter.cpp.o"
+},
+{
+  "directory": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/.\" -g -std=gnu++14 -fcolor-diagnostics -o CMakeFiles/Mini_project.dir/main.cpp.o -c \"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/main.cpp\"",
+  "file": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/main.cpp",
+  "output": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/Mini_project.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/.\" -g -std=gnu++14 -fcolor-diagnostics -o CMakeFiles/Mini_project.dir/Pet.cpp.o -c \"/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/Pet.cpp\"",
+  "file": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/Pet.cpp",
+  "output": "/Users/martinamacoch/CLionProjects/Mini_Project_MM_MNS/Mini project/cmake-build-debug/CMakeFiles/Mini_project.dir/Pet.cpp.o"
+}
+]

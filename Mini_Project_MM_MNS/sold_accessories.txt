@@ -1,0 +1,18 @@
+Accessory: Premium Food
+Price: 80 PLN
+------------------------
+Accessory: Luxury Cage
+Price: 250 PLN
+------------------------
+Accessory: Premium Food
+Price: 80 PLN
+------------------------
+Accessory: Squeaky Toy
+Price: 25 PLN
+------------------------
+Accessory: Premium Food
+Price: 80 PLN
+------------------------
+Accessory: Luxury Cage
+Price: 250 PLN
+------------------------

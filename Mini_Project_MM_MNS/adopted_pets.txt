@@ -1,0 +1,25 @@
+Pet name: Roth
+Owner name: marty
+PESEL: 03322304760
+Card: 1234123412341234
+--------------------------
+Pet name: Smoke
+Owner name: Martyna Macoch
+PESEL: 03322305555
+Card: 0909090911221122
+--------------------------
+Pet name: Lucky
+Owner name: Martyna Macoch
+PESEL: 03322304760
+Card: 1234123412341234
+--------------------------
+Pet name: Roth
+Owner name: karo
+PESEL: 12345678901
+Card: 1234567890123456
+--------------------------
+Pet name: Pharaon
+Owner name: Karolina Sulkowska
+PESEL: 22222222201
+Card: 1234123412341234
+--------------------------
